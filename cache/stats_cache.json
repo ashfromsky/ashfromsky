@@ -31,7 +31,7 @@
       "deletions": 1
     },
     "ashfromsky/ashfromsky": {
-      "head_oid": "d846dedf5059a092e55dfc55fd20287ecc387e02",
+      "head_oid": "9baf9245e018f632834486e8fb5bb7f4b103d52c",
       "my_commits": 48,
       "additions": 6993,
       "deletions": 4781
@@ -685,10 +685,10 @@
       "deletions": 0
     },
     "ashfromsky/yappin": {
-      "head_oid": "a6a8b1a442b6af03cf8a608e10e96c35a4878312",
-      "my_commits": 184,
-      "additions": 467753,
-      "deletions": 97987
+      "head_oid": "6cf27ab7a933cac73af6e9f4a92319bb7c0f0d11",
+      "my_commits": 194,
+      "additions": 513114,
+      "deletions": 101096
     },
     "ashfromsky/project-deepstrike": {
       "head_oid": "28f60abb59a8359e8c0bb9ebefef35d0df8befb6",
