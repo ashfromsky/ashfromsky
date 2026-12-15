@@ -31,7 +31,7 @@
       "deletions": 1
     },
     "ashfromsky/ashfromsky": {
-      "head_oid": "de36a2432d000174d57bcbe114d3624f0d59d13d",
+      "head_oid": "096809f5bb6ec0e20c02aaef1dcc877710e95fdd",
       "my_commits": 48,
       "additions": 6993,
       "deletions": 4781
@@ -893,6 +893,12 @@
       "my_commits": 41,
       "additions": 56067,
       "deletions": 3050
+    },
+    "ashfromsky/rust-educational-microservice": {
+      "head_oid": "fc65446ecd16cff172c3ed17bcd8b7751c602293",
+      "my_commits": 1,
+      "additions": 879,
+      "deletions": 0
     }
   }
 }
