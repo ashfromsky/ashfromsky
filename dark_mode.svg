@@ -83,7 +83,7 @@
 
     <tspan x="360" y="740" class="key">- GitHub Stats </tspan><tspan class="cc">--------------------------------------------------------------------</tspan>
     <tspan x="360" y="760" class="key">. Repos: </tspan><tspan id="repo_data_dots" class="cc">....... </tspan><tspan id="repo_data" class="value">119</tspan><tspan class="key"> {Contributed: </tspan><tspan id="contrib_data" class="value">130</tspan><tspan class="key">} | Stars: </tspan><tspan id="star_data_dots" class="cc">....... </tspan><tspan id="star_data" class="value">176</tspan>
-    <tspan x="360" y="780" class="key">. Commits: </tspan><tspan id="commit_data_dots" class="cc">............. </tspan><tspan id="commit_data" class="value">1,997</tspan><tspan class="key"> | Followers: </tspan><tspan id="follower_data_dots" class="cc">........ </tspan><tspan id="follower_data" class="value">25</tspan>
-    <tspan x="360" y="800" class="key">. Lines of Code on GitHub: </tspan><tspan id="loc_data_dots" class="cc">. </tspan><tspan id="loc_data" class="value">3,786,166</tspan><tspan class="text"> ( </tspan><tspan id="loc_add" class="add">4,202,829++</tspan><tspan class="text">, </tspan><tspan id="loc_del" class="del">416,663--</tspan><tspan class="text"> )</tspan>
+    <tspan x="360" y="780" class="key">. Commits: </tspan><tspan id="commit_data_dots" class="cc">............. </tspan><tspan id="commit_data" class="value">1,999</tspan><tspan class="key"> | Followers: </tspan><tspan id="follower_data_dots" class="cc">........ </tspan><tspan id="follower_data" class="value">25</tspan>
+    <tspan x="360" y="800" class="key">. Lines of Code on GitHub: </tspan><tspan id="loc_data_dots" class="cc">. </tspan><tspan id="loc_data" class="value">3,783,900</tspan><tspan class="text"> ( </tspan><tspan id="loc_add" class="add">4,208,089++</tspan><tspan class="text">, </tspan><tspan id="loc_del" class="del">424,189--</tspan><tspan class="text"> )</tspan>
   </text>
 </svg>
