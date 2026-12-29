@@ -31,7 +31,7 @@
       "deletions": 1
     },
     "ashfromsky/ashfromsky": {
-      "head_oid": "b753d9c9fc6e3f696d69ff282d6935834e6f3fc5",
+      "head_oid": "ade97322dad9dc9121fbf8999611ee8ee8577f39",
       "my_commits": 48,
       "additions": 6993,
       "deletions": 4781
@@ -685,10 +685,10 @@
       "deletions": 0
     },
     "ashfromsky/yappin": {
-      "head_oid": "c29702dfec9f9392896efd4d8feaf9347b495569",
-      "my_commits": 387,
-      "additions": 847128,
-      "deletions": 170240
+      "head_oid": "97857cfa4d180684edc938dfe0cc07f1e73358dc",
+      "my_commits": 395,
+      "additions": 860035,
+      "deletions": 186333
     },
     "ashfromsky/project-deepstrike": {
       "head_oid": "28f60abb59a8359e8c0bb9ebefef35d0df8befb6",
@@ -907,10 +907,10 @@
       "deletions": 128
     },
     "ashfromsky/drozdbot": {
-      "head_oid": "1af1811abc0e0d646d8c074ace84bc564c23914d",
-      "my_commits": 34,
-      "additions": 9291,
-      "deletions": 4621
+      "head_oid": "b324f52646c483b077a4a559b69e15b4278802ad",
+      "my_commits": 41,
+      "additions": 13875,
+      "deletions": 4910
     },
     "ashfromsky/bloodyfast": {
       "head_oid": "bfc68a077a5c724e4aee4686edef5fdcdb11cdca",
