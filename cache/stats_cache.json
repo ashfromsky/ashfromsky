@@ -31,7 +31,7 @@
       "deletions": 1
     },
     "ashfromsky/ashfromsky": {
-      "head_oid": "f3269e9bac9afd75a761a7ff81a1eda4b3b92b1d",
+      "head_oid": "64b685c670bb5e5196efc965bef4efab75e25dc3",
       "my_commits": 48,
       "additions": 6993,
       "deletions": 4781
@@ -919,10 +919,10 @@
       "deletions": 2328
     },
     "ashfromsky/polychka-dev": {
-      "head_oid": "00b24d57cd73619312fe0ed834f7299e386ccbde",
-      "my_commits": 45,
-      "additions": 63524,
-      "deletions": 8136
+      "head_oid": "82af64678bc65bc954777eb55654f2f7c8313287",
+      "my_commits": 92,
+      "additions": 116431,
+      "deletions": 18778
     }
   }
 }
